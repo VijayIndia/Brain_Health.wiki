@@ -51,3 +51,14 @@ Owls (analytical/methodical):<br>
 Deep work sessions (referencing Cal Newport's concept) — distraction-free focus blocks<br>
 Advanced planning systems — e.g., David Allen's "Getting Things Done" (GTD) method<br>
 Regular review sessions — periodic strategy check-ins against goals<br>
+
+# Books : <br>
+
+Change Your Brain, Change Your Life – Dr. Daniel Amen: "You can create the brain you want."<br>
+Limitless Expanded – Jim Kwik (his own book): "Expand your mind to fit your dreams."<br>
+The One Thing – Jay Papasan (co-author, guest): "Focus is the multiplier."<br>
+Why We Remember – (memory science): "Memory is storytelling, not storage."<br>
+Breath – James Nestor: "Your breath is your remote control for your brain and body."<br>
+Cleaning Up Your Mental Mess – Dr. Caroline Leaf: "You are not your thoughts. You are the thinker of your thoughts."<br>
+Healing the Modern Brain – Dr. Drew Ramsey: "A healthy brain is a joyful brain."<br>
+Brain Energy – Dr. Chris Palmer: "Heal your metabolism, you heal your mind."<br>
