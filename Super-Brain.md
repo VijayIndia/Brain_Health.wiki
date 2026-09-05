@@ -1,8 +1,13 @@
 # Food : 
 Water - Drink Water immediately after waking up<br>
-Brocolli - contains Sulforaphane that activates NRF2 pathway reduces Inflammatory markers <br>
+Vegetables:<br>
+   Brocolli - contains Sulforaphane that activates NRF2 pathway reduces Inflammatory markers <br>
+   Leafy greens<br>
+Healthy Fats - Avocados,Nuts,Seeds (60% of brain is fat)
+Antioxidants - Blueberries ("brain berries"),Dark chocolate, green tea<br>
 Polyphenols - berries<br> 
-Omega-3s - Fatty fish<br>
+Omega-3s - Fatty fish,walnuts, chia seeds<br>
+Nuts<br>
 
 #Supplements:
  Magnesium L-threonate - Improves Concentration,Memory,Sleep<br>
