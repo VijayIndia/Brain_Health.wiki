@@ -1,6 +1,14 @@
 # Food : 
 Water - Drink Water immediately after waking up<br>
 Brocolli - contains Sulforaphane that activates NRF2 pathway reduces Inflammatory markers <br>
+Polyphenols - berries<br> 
+Omega-3s - Fatty fish<br>
+
+#Supplements:
+ Magnesium L-threonate - Improves Concentration,Memory,Sleep<br>
+
+# Sleep :
+  > 6 hrs everyday 
 
 # Excercise : 
 
@@ -18,6 +26,9 @@ iii)Visualizing Excercise Imagination, how day will feel<br>
 **Adv:** When we have normal DMN - we feel pleasant,<br>
 **DisAdv:** When we have overactive DMN , it leads to Rumination and leads to worry,past mistakes<br><br>
  ii)
+
+# Social Connection : 
+  i)Quality close relationships are among the strongest predictors of healthy brain aging — as important as sleep, exercise, and nutrition<br>
 
 # Brain wise : 
 
